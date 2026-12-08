@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T14:58:36",
+  "geradoEm": "2026-12-08T21:17:06",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -13,6 +13,17 @@
     "Guilherme"
   ],
   "atividades": [
+    {
+      "id": "430c5ab5-32d3-818e-8ca8-c527b8f4e52f",
+      "nome": "Orientação sobre fotos em aditivos em geral (Paula)",
+      "setor": "Paula",
+      "responsavel": "Paula",
+      "prioridade": "Média",
+      "status": "A Fazer",
+      "semana": "2026-12-03",
+      "obs": "",
+      "origem": "Enviada de › RAS Obras › João Vitor"
+    },
     {
       "id": "3e2c5ab5-32d3-8156-b5d8-de533b8dbab9",
       "nome": "Mandar premissas do contrato do condomínio",
