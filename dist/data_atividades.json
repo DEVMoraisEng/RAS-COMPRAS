@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T17:29:36",
+  "geradoEm": "2026-12-15T11:49:50",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -153,17 +153,6 @@
       "prioridade": "Média",
       "status": "Concluído",
       "semana": "2026-08-24",
-      "obs": "",
-      "origem": ""
-    },
-    {
-      "id": "3c3c5ab5-32d3-8016-900b-ec740362acde",
-      "nome": "teste",
-      "setor": "Wenzel",
-      "responsavel": "Wenzel",
-      "prioridade": "Média",
-      "status": "",
-      "semana": "",
       "obs": "",
       "origem": ""
     },
